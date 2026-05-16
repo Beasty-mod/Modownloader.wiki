@@ -14,7 +14,7 @@ It is an open-source application, used for downloading mods automatically into y
 <img width="730" height="35" alt="image" src="https://github.com/user-attachments/assets/22a432ec-6b44-42d2-89ba-60fd37480347" />
 
 ## How I got the idea:
-#### -> I downloaded mods from the web to play in Minecraft, But then one day I thought, It would've been good If we had an app to do so.
+ **-> I downloaded mods from the web to play in Minecraft, But then one day I thought, It would've been good If we had an app to do so.**
 
 ## How You Can Help:
   - Report bugs and issues
