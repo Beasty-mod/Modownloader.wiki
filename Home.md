@@ -12,7 +12,9 @@ It is an open-source application, used for downloading mods automatically into y
    - **Step 2** = Search and download a specific version of a mod that you want.
   
 <img width="730" height="35" alt="image" src="https://github.com/user-attachments/assets/22a432ec-6b44-42d2-89ba-60fd37480347" />
-<img width="1352" height="445" alt="image" src="https://github.com/user-attachments/assets/de2b6e8a-d775-4729-91e9-12f9eafeacba" /> 
+
+## How I got the idea:
+#### -> I downloaded mods from the web to play in Minecraft, But then one day I thought, It would've been good If we had an app to do so.
 
 ## How You Can Help:
   - Report bugs and issues
